@@ -13,8 +13,13 @@ For more information on Rack, visit http://rack.github.io/.
 
 ## gocd-contrib Fork
 
-This fork is intended as temporary to validate jruby-rack changes for use in GoCD with quicker turnaround time. The goal is to
-merge changes upstream, and avoid use of this fork. You are not recommended to create dependencies on it.
+> [!IMPORTANT]
+> This fork is deprecated and no longer in use, since all changes have been merged and released [upstream at jruby/jruby-rack](https://github.com/jruby/jruby-rack).
+>
+> This fork was intended as temporary to validate jruby-rack changes for use in GoCD with quicker turnaround time. The goal was to
+> merge changes upstream, and avoid use of this fork. You are not recommended to create dependencies on it.
+>
+> Its main deviation from upstream jruby-rack is that its `1.3.x` stream retained compatibility with JRuby `9.4` while incorporating all other changes. JRuby 9.4 support was dropped upstream for the `1.3.x` release. In all other ways it is identical to upstream jruby-rack `1.3.0`.
 
 If necessary, it is available through [https://jitpack.io](https://jitpack.io).
 
@@ -24,7 +29,7 @@ repositories {
 }
 
 dependencies {
-  implementation 'com.github.gocd-contrib:jruby-rack:1.2.3.10'
+  implementation 'com.github.gocd-contrib:jruby-rack:1.3.0.15'
 }
 ```
 
